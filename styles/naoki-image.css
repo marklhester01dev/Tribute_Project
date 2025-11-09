@@ -1,0 +1,29 @@
+.artwork-section-one, .artwork-section-two, .artwork-section-three{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.art-two{
+    margin-right: 1.30rem;
+}
+
+.art-three{
+    margin-left: 1.45rem;
+    width: 19.7rem;
+}
+
+.art-four{
+    width: 18.46rem;
+}
+
+.art-five, .art-six{
+    width: 18rem;
+}
+
+.art-five{
+    margin-left: 1rem;
+    margin-right: 0.85rem;
+}

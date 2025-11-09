@@ -1,0 +1,146 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+    background-image: url(..//image/fuji.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header{
+    height: 4.5rem;
+}
+
+.name{
+    font-size: 3rem;
+    font-family: "Montserrat", "Roboto", Arial;
+    font-weight: 900;
+    text-align: center;
+    padding-top: 10px;
+    color:rgb(255, 255, 255);
+}
+
+.description{
+    margin: 0.6rem;
+    display: flex;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    margin-top: 2rem;
+}
+
+.image-holder{
+    display: flex;
+    width: 13rem;
+    height: 13rem;
+    margin: 0.5rem;
+}
+
+.image{
+    margin: 0.3rem;
+    border-radius: 5px;
+}
+
+.personal-info, .info, .details, .subsection-title, .subsection-description, .subsection-title, .subsection-description, .subsection-two-title, .foot-one, .foot{
+    color: rgb(255,255,255);
+}
+
+.personal-info{
+    font-family: "Montserrat", "Roboto", Arial;
+    font-weight: 900;
+    font-size: 1.5rem;
+    margin-top: 0.6rem;
+    margin-bottom: 0.7rem;
+
+}
+
+.separator{
+    margin-top: 0.5rem;
+}
+
+.info{
+    font-family: "Montserrat", "Roboto", Arial;
+    font-weight: bold;
+}
+
+.details{
+    font-family: "Montserrat", "Roboto", Arial;
+}
+
+.subsection{
+    display: flex;
+    flex-direction: row;
+    column-gap: 1rem;
+    margin-right: 0.6rem;
+    margin-left: 0.6rem;
+    margin-top: 1.5rem;
+}
+
+.subsection-holder, .subsection-two-holder{
+    font-family: "Montserrat", "Roboto", Arial;
+    border-radius: 5px;
+}
+
+.subsection-holder{
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    padding-bottom: 1rem;
+}
+
+.subsection-title, .subsection-two-title{
+    font-size: 1.5rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.subsection-description, .subsection-two-description{
+    display: block;
+    text-align: justify;
+    margin-left: 0.75rem;
+    margin-right: 0.75rem;
+    margin-top: 5px;
+    display: flex;
+    flex: 0.5;
+}
+
+.subsection-two{
+    display: flex;
+    flex-direction: row;
+    column-gap: 1rem;
+    margin-top: 1rem;
+    margin-right: 0.6rem;
+     margin-left: 0.6rem;
+}
+
+.subsection-two-holder{
+    box-shadow: 1px 1px 5px rgba(0, 0 ,0, 0.5);
+    padding-bottom: 1rem;
+}
+
+.subsection-two-holder:nth-child(1){
+    flex: 1;
+}
+
+.subsection-two-title{
+    font-family: "Qwitcher Grypen", "Monserrat", Arial;
+    font-size: 5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+footer{
+    text-align: center;
+    background-color: rgb(2, 133, 255);
+    padding: 1.5rem;
+    margin-top: 1rem;
+    opacity: 0.7;
+}
+
+.foot, .foot-one{
+   font-family: Arial;
+   font-size: 1rem;
+}
+
+.foot-one{
+    font-weight: bold;
+}
